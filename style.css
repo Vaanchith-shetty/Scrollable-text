@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 100px;
+    overflow: hidden;
+}
+
+.scroll-text {
+    position: absolute;
+    white-space: nowrap;
+    animation :  scroll 5s linear infinite;
+}
+
+/* Blinking text */
+.blink-text {
+    animation: blink 1s infinite;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(100%);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
